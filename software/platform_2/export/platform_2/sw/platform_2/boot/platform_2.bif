@@ -1,0 +1,6 @@
+/*platform_2*/
+the_ROM_image:
+{
+   <bitstream> 
+   <elf> 
+}

@@ -1,0 +1,11 @@
+LaunchTargetManager/org.eclipse.launchbar.core.launchTargetType.local,Local/arch=x86_64
+LaunchTargetManager/org.eclipse.launchbar.core.launchTargetType.local,Local/name=Local
+LaunchTargetManager/org.eclipse.launchbar.core.launchTargetType.local,Local/os=win32
+configDescList=org.eclipse.launchbar.core.descriptorType.default\:Debugger_FSBL-Default,org.eclipse.launchbar.core.descriptorType.default\:TP3X4_service-Release,org.eclipse.launchbar.core.descriptorType.default\:TP3X4_Debug
+eclipse.preferences.version=1
+org.eclipse.launchbar.core.descriptorType.default\:Debugger_FSBL-Default/activeLaunchMode=run
+org.eclipse.launchbar.core.descriptorType.default\:Debugger_FSBL-Default/activeLaunchTarget=org.eclipse.launchbar.core.launchTargetType.local\:Local
+org.eclipse.launchbar.core.descriptorType.default\:Debugger_TP3X4_service-Default/activeLaunchMode=debug
+org.eclipse.launchbar.core.descriptorType.default\:Debugger_TP3X4_service-Default/activeLaunchTarget=org.eclipse.launchbar.core.launchTargetType.local\:Local
+org.eclipse.launchbar.core.descriptorType.default\:TP3X4_Debug/activeLaunchMode=debug
+org.eclipse.launchbar.core.descriptorType.default\:TP3X4_service-Release/activeLaunchMode=debug

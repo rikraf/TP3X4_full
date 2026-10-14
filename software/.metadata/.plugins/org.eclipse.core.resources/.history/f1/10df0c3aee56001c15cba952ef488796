@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="ASCII"?>
+<sdkproject:SdkProject xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:sdkproject="http://www.xilinx.com/sdkproject" name="TP3X4_service" location="C:/XilinxProjects/TP3X4_full/software/TP3X4_service" platform="C:/XilinxProjects/TP3X4_full/software/platform_1/export/platform_1/platform_1.xpfm" platformUID="xilinx:kcu105::0.0(custom)" systemProject="TP3X4_service_system" sysConfig="platform_1" runtime="C/C++" cpu="standalone_domain" cpuInstance="microblaze_0" os="standalone" mssSignature="f1775380d976fd9479430b98fcfb8ef8">
+  <configuration name="Debug" id="xilinx.gnu.mb.exe.debug.2001219423">
+    <configBuildOptions xsi:type="sdkproject:SdkOptions"/>
+    <lastBuildOptions xsi:type="sdkproject:SdkOptions"/>
+  </configuration>
+  <configuration name="Release" id="xilinx.gnu.mb.exe.release.397747986" dirty="true">
+    <configBuildOptions xsi:type="sdkproject:SdkOptions"/>
+    <lastBuildOptions xsi:type="sdkproject:SdkOptions"/>
+  </configuration>
+  <template appTemplateName="empty_application"/>
+</sdkproject:SdkProject>

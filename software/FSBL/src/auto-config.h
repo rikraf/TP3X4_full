@@ -1,0 +1,6 @@
+#ifndef __AUTO_CONFIG_H_
+#define __AUTO_CONFIG_H_
+
+#define CONFIG_STDINOUT_BASEADDR      0x40600000
+#define CONFIG_UARTLITE	1
+#endif

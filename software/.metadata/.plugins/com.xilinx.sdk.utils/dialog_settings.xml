@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section name="Workbench">
+	<item key="scw_hwspec" value="C:\XilinxProjects\TP3X4_full\hw_export"/>
+	<item key="scw_hwspec_file_selection" value="C:\XilinxProjects\TP3X4_full\hw_export"/>
+	<item key="sdx_program_fpga_view_bit_bmm_browse_key" value="C:\XilinxProjects\TP3X4_full\software\TP3X4_service\_ide\bitstream"/>
+	<item key="fpga_elf_mem_selection" value="C:\XilinxProjects\TP3X4_full\software\TP3X4_service\Release"/>
+	<item key="tcf_debug_app_selection" value="C:\XilinxProjects\TP3X4_full\software\TP3X4_service\Release"/>
+</section>

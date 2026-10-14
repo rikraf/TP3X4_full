@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section name="Workbench">
+	<item key="TP3X4_service_system-bitFile" value="C:\XilinxProjects\TP3X4_full\software\TP3X4_service\_ide\bitstream\TP3X4_full_50.bit"/>
+	<item key="TP3X4_service_system-bmmFile" value="C:\XilinxProjects\TP3X4_full\software\TP3X4_service\_ide\bitstream\TP3X4_full_50.mmi"/>
+	<item key="TP3X4_service_system-target" value="Local"/>
+	<item key="TP3X4_service_system-device" value="Auto Detect"/>
+	<item key="TP3X4_service_system-partial_bit" value="false"/>
+	<item key="TP3X4_service_system-skip_rev_check" value="false"/>
+	<item key="programfpga.sdxproject" value="TP3X4_service_system"/>
+	<item key="TP3X4_service_system-microblaze_0-initElf" value="C:\XilinxProjects\TP3X4_full\software\TP3X4_service\Release\TP3X4_service.elf"/>
+	<item key="devices_info_Local" value="{&quot;cables&quot;:[{&quot;name&quot;:&quot;Digilent JTAG-SMT2NC 210308AE6F8B&quot;,&quot;indexContextMap&quot;:{&quot;4&quot;:&quot;jsn-JTAG-SMT2NC-210308AE6F8B-13822093-0&quot;}}]}"/>
+</section>
